@@ -4,7 +4,7 @@ export default () => ({
   bundle: true,
   minify: true,
   sourcemap: false,
-  exclude: ['!@aws-sdk/client-cognito-identity-provider'],
-  external: ['!@aws-sdk/client-cognito-identity-provider'],
+  exclude: ['@aws-sdk/*'],
+  external: ['@aws-sdk/*'],
   plugins: [esbuildPluginTsc()],
 });
